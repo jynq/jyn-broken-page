@@ -2,7 +2,7 @@
 
 **English** | [Polski](README.pl.md)
 
-A small ceramics shop that visitors break themselves with switches. The faults are deliberate and the delays are simulated.
+A small ceramics shop that visitors break themselves with switches. The faults are deliberate and the delays are simulated. Polish and English interface, light and dark theme.
 
 **Live:** https://broken-page.jyn.com.pl
 

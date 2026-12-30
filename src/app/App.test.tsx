@@ -114,11 +114,20 @@ describe('App', () => {
     expect(screen.getByRole('link', { name: 'Fix your page with me' })).toHaveAttribute('href', 'https://example.com/contact');
   });
 
+  it('switches the theme and remembers it', async () => {
+    render(<App />);
+    await press('Switch to dark theme');
+    expect(document.documentElement).toHaveAttribute('data-theme', 'dark');
+    expect(localStorage.getItem('jyn-theme')).toBe('dark');
+    await press('Switch to light theme');
+    expect(document.documentElement).toHaveAttribute('data-theme', 'light');
+  });
+
   it('links the logo to the author page', () => {
     render(<App />);
     const logo = screen.getByRole('link', { name: 'JYN, home page' });
     expect(logo).toHaveTextContent('<JYN/>');
-    expect(logo).toHaveAttribute('href', 'https://jyn.com.pl');
+    expect(logo).toHaveAttribute('href', 'https://jyn.com.pl/');
   });
 
   it('moves focus to the shop area after leaving the results', async () => {

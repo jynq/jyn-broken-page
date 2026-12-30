@@ -3,8 +3,10 @@
     "brand": "JYN, home page",
     "title": "Break this page",
     "description": "A small ceramics shop you break with switches, to feel what gets in your customers' way.",
-    "disclaimer": "The faults are deliberate and the delays are simulated."
+    "disclaimer": "The faults are deliberate and the delays are simulated.",
+    "rights": "© {{year}} Łukasz Filip Jyn. All rights reserved. v{{version}}"
   },
+  "theme": { "toLight": "Switch to light theme", "toDark": "Switch to dark theme" },
   "languages": { "label": "Language", "pl": "Polski", "en": "English" },
   "mission": {
     "goal": "Buy the blue mug",

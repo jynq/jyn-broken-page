@@ -3,8 +3,10 @@
     "brand": "JYN, strona główna",
     "title": "Zepsuj tę stronę",
     "description": "Mały sklep z ceramiką, który psujesz przełącznikami, żeby poczuć, co przeszkadza klientom.",
-    "disclaimer": "Usterki są celowe, a opóźnienia symulowane."
+    "disclaimer": "Usterki są celowe, a opóźnienia symulowane.",
+    "rights": "© {{year}} Łukasz Filip Jyn. Wszelkie prawa zastrzeżone. v{{version}}"
   },
+  "theme": { "toLight": "Włącz jasny motyw", "toDark": "Włącz ciemny motyw" },
   "languages": { "label": "Język", "pl": "Polski", "en": "English" },
   "mission": {
     "goal": "Kup niebieski kubek",

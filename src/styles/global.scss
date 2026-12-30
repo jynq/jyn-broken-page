@@ -3,12 +3,26 @@
   --pale-mint: #c4e4d6;
   --snow: #f4fbf8;
   --pine: #0d2f28;
-  --shadow: #06201b;
-  --pavement: #1d5044;
+  --street: #e3efe9;
+  --street-ink: #0d2f28;
+  --sign: #17594a;
+  --brand: #c43616;
+  --shadow: #a3c2b5;
+  --pavement: #c9ded4;
   --coral: #ff5b3a;
   --coral-ink: #1d0701;
-  --focus: #fff;
+  --focus: var(--pine);
   color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --street: #0d2f28;
+  --street-ink: #e9f6f0;
+  --sign: var(--mint);
+  --brand: var(--coral);
+  --shadow: #06201b;
+  --pavement: #1d5044;
+  --focus: #fff;
 }
 
 * {
@@ -19,8 +33,8 @@
 body {
   margin: 0;
   font: 16px/1.5 'Gabarito Variable', system-ui, sans-serif;
-  color: #e9f6f0;
-  background: var(--pine);
+  color: var(--street-ink);
+  background: var(--street);
   overflow-x: clip;
 }
 
@@ -57,4 +71,10 @@ svg {
 :focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
+}
+
+:root[data-theme-switching]::view-transition-old(root),
+:root[data-theme-switching]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }
