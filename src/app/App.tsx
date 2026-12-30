@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import { version } from '../../package.json';
 import { useFaultStore } from '../faults/faultStore';
 import { currentLanguage, languages } from '../locales/translations';
 import { MissionBar } from '../mission/MissionBar';
@@ -9,6 +10,8 @@ import { Results } from '../results/Results';
 import { buildShareLink } from '../sharing/shareLink';
 import styles from './App.module.scss';
 import { BreakableShop } from './BreakableShop';
+
+const year = new Date().getFullYear();
 
 export function App() {
   const { t, i18n } = useTranslation();
@@ -47,7 +50,10 @@ export function App() {
         <FaultPanel />
       </div>
       <footer className={styles.footer}>
-        <p>{t('app.description')}</p>
+        <div>
+          <p>{t('app.description')}</p>
+          <p>{t('app.rights', { year, version })}</p>
+        </div>
         <div role="group" aria-label={t('languages.label')}>
           {languages.map((option) => (
             <button

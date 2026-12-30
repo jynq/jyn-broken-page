@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useFaultStore } from '../faults/faultStore';
 import { formatClock } from '../locales/formatting';
+import { ThemeToggle } from '../theme/ThemeToggle';
 import { Brand } from './Brand';
 import styles from './MissionBar.module.scss';
 import { useMissionStore } from './missionStore';
@@ -26,7 +27,10 @@ export function MissionBar() {
   return (
     <header className={styles.bar}>
       <div className={styles.sign}>
-        <Brand />
+        <div className={styles.top}>
+          <Brand />
+          <ThemeToggle />
+        </div>
         <h1 style={{ rotate: `${activeFaults.length * 0.35}deg` }}>{t('mission.goal')}</h1>
         <p>{t('app.disclaimer')}</p>
       </div>

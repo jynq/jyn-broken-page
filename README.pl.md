@@ -2,13 +2,13 @@
 
 [English](README.md) | **Polski**
 
-Mały sklep z ceramiką, który odwiedzający sami psują przełącznikami. Błędy są celowe, a opóźnienia symulowane.
+Mały sklep z ceramiką, który odwiedzający sami psują przełącznikami. Błędy są celowe, a opóźnienia symulowane. Interfejs po polsku i po angielsku, motyw jasny i ciemny.
 
 **Na żywo:** https://broken-page.jyn.com.pl
 
 ## Instalacja
 
-Wymaga Node.js 22.12 or newer.
+Wymaga Node.js 22.12 lub nowszego.
 
 ```bash
 git clone https://github.com/jynq/jyn-broken-page.git

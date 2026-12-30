@@ -7,7 +7,7 @@ export function Brand() {
   const { t } = useTranslation();
 
   return (
-    <a className={styles.brand} href="https://jyn.com.pl" aria-label={t('app.brand')}>
+    <a className={styles.brand} href="https://jyn.com.pl/" aria-label={t('app.brand')}>
       <span>{logo.opening}</span>
       {logo.name}
       <span>{logo.closing}</span>
