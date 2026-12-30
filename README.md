@@ -1,19 +1,31 @@
 # Break this page
 
+**English** | [Polski](README.pl.md)
+
 A small ceramics shop that visitors break themselves with switches. The faults are deliberate and the delays are simulated.
 
-## Run
+**Live:** https://broken-page.jyn.com.pl
 
-```sh
+## Installation
+
+Requires Node.js 22.12 or newer.
+
+```bash
+git clone https://github.com/jynq/jyn-broken-page.git
+cd jyn-broken-page
 npm install
 npm run dev
 ```
 
-`npm run lint`, `npm test` and `npm run build` run the checks.
+## Checks and build
 
-The contact button next to the results opens the address from `VITE_CONTACT_URL` in `.env.production`.
+```bash
+npm run lint
+npm test
+npm run build
+```
 
-Every push to `main` publishes the page at https://broken-page.jyn.com.pl/.
+The contact button opens the address from `VITE_CONTACT_URL` in `.env.production`. Every push to `main` publishes the page.
 
 ## Add a fault
 
